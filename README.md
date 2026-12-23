@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Rani Mia 👋
 
-<!--
-**ranimia/ranimia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**iOS Developer | Swift & SwiftUI**
 
-Here are some ideas to get you started:
+I build native Apple-platform apps at [Professor Lab](https://professorlab.us), with a focus on clean design, privacy, and tools people use every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📱 Apps
+
+| App | What it does | Get it |
+| --- | --- | --- |
+| **RedactCam** | Redact sensitive information in photos before you share them. | [Download on the App Store](https://apps.apple.com/us/app/redactcam/id6839834620) |
+| **Screen Recoder** | Record your screen with a simple, focused workflow. | [Download on the App Store](https://apps.apple.com/us/app/id6846203624) |
+| **Noor Quran** | A calm, focused Quran reading experience for iOS. | Coming soon |
+
+## 🛠️ Tech Stack
+
+- **Languages:** Swift
+- **Frameworks:** SwiftUI, UIKit, Combine, AVFoundation, Core Data / SwiftData
+- **Platforms:** iOS, macOS
+- **Tools:** Xcode, Git & GitHub, App Store Connect
+
+## 🌐 Connect
+
+- Website: [professorlab.us](https://professorlab.us)
+- LinkedIn: [linkedin.com/in/rani58](https://de.linkedin.com/in/rani58)
+- Email: [support@professorlab.us](mailto:support@professorlab.us)
+
+---
+
+*Building Professor Lab apps: Screen Recoder, RedactCam, and Noor Quran.*
